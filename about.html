@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | 3K Investment Partners LLP</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0b0f14;
+color:#e6edf3;
+line-height:1.8;
+}
+
+a{text-decoration:none;}
+/* HEADER */
+body{
+padding-top:90px;
+}
+.dropdown{
+position:relative;
+}
+
+.dropdown-menu{
+position:absolute;
+top:120%;
+left:0;
+min-width:220px;
+background:rgba(0,0,0,0.9);
+backdrop-filter:blur(15px);
+border-radius:12px;
+padding:0.5rem 0;
+opacity:0;
+visibility:hidden;
+transform:translateY(10px);
+transition:0.3s ease;
+}
+
+.dropdown-menu a{
+display:block;
+padding:0.8rem 1.5rem;
+color:#fff;
+}
+
+.dropdown-menu a:hover{
+background:rgba(0,224,255,0.2);
+color:#00e0ff;
+}
+
+.dropdown:hover .dropdown-menu{
+opacity:1;
+visibility:visible;
+transform:translateY(0);
+}
+
+.appointment-btn{
+margin-left:1.5rem;
+padding:0.8rem 1.8rem;
+border-radius:40px;
+background:linear-gradient(90deg,#00e0ff,#008cff);
+color:#000;
+font-weight:600;
+}
+
+.main-header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.75);
+backdrop-filter:blur(15px);
+padding:1rem 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+transition:0.3s ease;
+}
+
+.main-header.scrolled{
+padding:0.6rem 5%;
+background:rgba(0,0,0,0.9);
+}
+
+.logo img{
+height:70px;
+transition:0.3s;
+}
+
+.main-header.scrolled .logo img{
+height:55px;
+}
+
+.nav-links{
+display:flex;
+gap:2rem;
+align-items:center;
+}
+
+.nav-links a{
+color:#fff;
+font-weight:500;
+position:relative;
+}
+
+.nav-links a::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+left:0;
+bottom:-6px;
+background:#00e0ff;
+transition:0.3s;
+}
+
+.nav-links a:hover::after{
+width:100%;
+}
+
+/* HERO */
+
+.about-hero{
+height:80vh;
+background:url("https://images.unsplash.com/photo-1551836022-d5d88e9218df") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+}
+
+.about-hero::after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(135deg,rgba(0,0,0,0.88),rgba(0,25,45,0.75));
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+text-align:center;
+max-width:900px;
+padding:2rem;
+}
+
+.hero-content h1{
+font-size:3rem;
+color:#00e0ff;
+margin-bottom:1rem;
+}
+
+.hero-content p{
+font-size:1.2rem;
+opacity:0.9;
+}
+
+/* SECTION */
+
+.section{
+max-width:1100px;
+margin:5rem auto;
+padding:0 2rem;
+}
+
+.section h2{
+color:#00c3ff;
+margin-bottom:1.5rem;
+font-size:2rem;
+}
+
+.section p{
+margin-bottom:1.2rem;
+opacity:0.9;
+}
+
+/* IMAGE BLOCK */
+
+.image-block{
+margin:4rem 0;
+border-radius:20px;
+overflow:hidden;
+}
+
+.image-block img{
+width:100%;
+display:block;
+}
+
+/* VALUES GRID */
+
+.values-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:2rem;
+margin-top:2rem;
+}
+
+.value-card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+padding:2rem;
+border-radius:20px;
+border:1px solid rgba(255,255,255,0.1);
+transition:0.3s;
+}
+
+.value-card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 40px rgba(0,224,255,0.4);
+}
+
+.value-card h3{
+color:#00e0ff;
+margin-bottom:0.8rem;
+}
+
+/* STATS */
+
+.stats{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+margin:5rem 0;
+}
+
+.stat{
+text-align:center;
+margin:1rem;
+}
+
+.stat h3{
+font-size:2.5rem;
+color:#00e0ff;
+}
+
+/* CTA */
+
+.cta{
+text-align:center;
+padding:6rem 2rem;
+background:linear-gradient(135deg,#02121c,#002b44);
+}
+
+.cta h2{
+font-size:2rem;
+margin-bottom:1rem;
+}
+
+.cta-btn{
+display:inline-block;
+margin-top:2rem;
+padding:1.5rem 5rem;
+font-size:1.1rem;
+border-radius:60px;
+background:linear-gradient(90deg,#00e0ff,#008cff);
+color:#000;
+font-weight:700;
+box-shadow:0 0 40px rgba(0,224,255,0.8);
+transition:0.3s ease;
+}
+
+.cta-btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 60px rgba(0,224,255,1);
+}
+
+footer{
+text-align:center;
+padding:2rem;
+background:#071018;
+font-size:0.9rem;
+opacity:0.7;
+margin-top:4rem;
+}
+.nav-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+width:100%;
+}
+
+.nav-right{
+display:flex;
+align-items:center;
+gap:1.5rem;
+}
+
+.hamburger{
+display:none;
+font-size:1.6rem;
+color:#fff;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+ <header class="main-header" id="header">
+  <div class="nav-container">
+
+    <div class="logo">
+      <img src="logo.png" alt="3K Investment Partners LLP">
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <div class="dropdown">
+  <a href="#">Services ▾</a>
+
+  <div class="dropdown-menu">
+
+    <a href="financial-blueprint.html">Financial Blueprint</a>
+
+    <a href="insurance-planning.html">Insurance Planning</a>
+
+    <a href="tax-planning.html">Tax Planning</a>
+
+    <a href="wealth-management.html">Wealth Management</a>
+
+    <a href="family-education.html">Family Education Planning</a>
+
+  </div>
+</div>
+
+      <div class="dropdown">
+  <a href="#">Products ▾</a>
+  <div class="dropdown-menu">
+    <a href="mutual-fund.html">Mutual Fund</a>
+    <a href="equity.html">Equity</a>
+    <a href="global-investment.html">Global Investment</a>
+    <a href="life-insurance.html">Life Insurance</a>
+    <a href="health-insurance.html">Health Insurance</a>
+    <a href="general-insurance.html">General Insurance</a>
+    <a href="portfolio-management.html">Portfolio Management</a>
+  </div>
+</div>
+
+      <a href="blogs.html">Blog</a>
+      <a href="#contact">Contact Us</a>
+
+      <div class="dropdown">
+        <a href="#">Login ▾</a>
+        <div class="dropdown-menu">
+          <a href="https://www.camsonline.com/" target="_blank">Mutual Fund Login</a>
+          <a href="https://www.npscra.nsdl.co.in/" target="_blank">NPS Account Login</a>
+          <a href="https://www.cdslindia.com/" target="_blank">Demat Account Login</a>
+          <a href="https://jiraaf.com/" target="_blank">Jiraaf</a>
+          <a href="https://www.finzy.com/" target="_blank">Finzy</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="nav-right">
+      <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ31nh-JqEXVSRCJLqOdpH52d20dfSjBJt-J7Qmi1d1HwTndn4Yq8hfMK1nE9VMchI8eCSw7OXW0?gv=true" target="_blank" class="appointment-btn">
+        Book Consultation
+      </a>
+
+      <div class="hamburger" id="hamburger">
+        ☰
+      </div>
+    </div>
+
+  </div>
+</header>
+<section class="about-hero">
+<div class="hero-content">
+<h1>About 3K Investment Partners</h1>
+<p>Helping clients accumulate, preserve, enjoy, and distribute wealth with confidence.</p>
+</div>
+</section>
+
+<section class="section">
+
+<h2>Who We Are</h2>
+
+<p>
+At 3K Investment Partners, we are dedicated to helping our clients achieve financial peace of mind.
+We provide expert guidance across wealth accumulation, risk protection,
+tax efficiency, and long-term portfolio strategy.
+</p>
+
+<p>
+As a trusted provider of mutual funds and financial advisory services,
+we support our clients in making informed, disciplined financial decisions.
+Our approach is structured, transparent, and long-term focused.
+</p>
+
+</section>
+
+<div class="image-block">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Advisory Meeting">
+</div>
+
+<section class="section">
+
+<h2>Our Mission</h2>
+
+<p>
+To empower individuals and families with structured financial strategies
+that create stability, growth, and generational wealth.
+</p>
+
+<h2>Our Vision</h2>
+
+<p>
+To become a leading advisory firm recognized for integrity,
+discipline, and consistent long-term client outcomes.
+</p>
+
+</section>
+
+<section class="section">
+
+<h2>Integrity Statement</h2>
+
+<div class="values-grid">
+
+<div class="value-card">
+<h3>Honest Communication</h3>
+<p>We communicate transparently and clearly at every step.</p>
+</div>
+
+<div class="value-card">
+<h3>Regulatory Compliance</h3>
+<p>We comply fully with applicable laws and financial regulations.</p>
+</div>
+
+<div class="value-card">
+<h3>Fair Relationships</h3>
+<p>We treat clients, partners, and colleagues with respect and fairness.</p>
+</div>
+
+<div class="value-card">
+<h3>Accountability</h3>
+<p>We take responsibility for our actions and recommendations.</p>
+</div>
+
+<div class="value-card">
+<h3>Long-Term Focus</h3>
+<p>We prioritize sustainable improvement over short-term results.</p>
+</div>
+
+<div class="value-card">
+<h3>Community Commitment</h3>
+<p>We maintain independence to better serve our local community.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Our Business Approach</h2>
+
+<p>
+We maintain firm independence and local control to ensure
+client-first decision making. Our advisory model focuses on
+structured asset allocation, disciplined execution, and continuous monitoring.
+</p>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h3>10+ Years</h3>
+<p>Combined Advisory Experience</p>
+</div>
+
+<div class="stat">
+<h3>1000+</h3>
+<p>Clients Served</p>
+</div>
+
+<div class="stat">
+<h3>₹100+ Cr</h3>
+<p>Assets Advised</p>
+</div>
+
+</section>
+
+<section class="cta">
+<h2>Ready to Begin Your Financial Journey?</h2>
+<a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ31nh-JqEXVSRCJLqOdpH52d20dfSjBJt-J7Qmi1d1HwTndn4Yq8hfMK1nE9VMchI8eCSw7OXW0?gv=true" target="_blank" class="cta-btn">Get Consultation</a>
+</section>
+
+<footer>
+© 2026 3K Investment Partners LLP | All Rights Reserved
+</footer>
+<script>
+window.addEventListener("scroll",function(){
+const header=document.querySelector(".main-header");
+header.classList.toggle("scrolled",window.scrollY>50);
+});
+</script>
+
+</body>
+</html>

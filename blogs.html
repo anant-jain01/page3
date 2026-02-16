@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3K Investment Partners | Blogs</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ------------------ GLOBAL ------------------ */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#02121c,#041f2e);
+color:#fff;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+/* ------------------ HEADER ------------------ */
+
+.main-header{
+position:sticky;
+top:0;
+width:100%;
+backdrop-filter:blur(18px);
+background:rgba(0,0,0,0.6);
+transition:0.4s;
+z-index:999;
+}
+
+.main-header.scrolled{
+padding:8px 0;
+background:rgba(0,0,0,0.85);
+}
+
+.nav-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 5%;
+}
+
+.logo img{
+height:70px;
+transition:0.4s;
+}
+
+.main-header.scrolled .logo img{
+height:55px;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+align-items:center;
+}
+
+.nav-links a{
+position:relative;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#00e0ff;
+}
+
+.nav-links a::after{
+content:"";
+position:absolute;
+bottom:-6px;
+left:0;
+width:0%;
+height:2px;
+background:#00e0ff;
+transition:0.3s;
+}
+
+.nav-links a:hover::after{
+width:100%;
+}
+
+.dropdown{
+position:relative;
+}
+
+.dropdown-menu{
+position:absolute;
+top:40px;
+left:0;
+background:rgba(0,0,0,0.85);
+backdrop-filter:blur(15px);
+border-radius:8px;
+padding:10px 0;
+display:none;
+min-width:220px;
+}
+
+.dropdown-menu a{
+display:block;
+padding:10px 20px;
+transition:0.3s;
+}
+
+.dropdown-menu a:hover{
+background:rgba(0,224,255,0.2);
+}
+
+.dropdown:hover .dropdown-menu{
+display:block;
+animation:fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(10px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+.appointment-btn{
+padding:12px 24px;
+border-radius:30px;
+background:linear-gradient(90deg,#00e0ff,#008cff);
+font-weight:600;
+color:#000;
+box-shadow:0 0 20px rgba(0,224,255,0.6);
+transition:0.3s;
+}
+
+.appointment-btn:hover{
+transform:scale(1.05);
+}
+
+/* ------------------ BLOG SECTION ------------------ */
+
+.blog-section{
+padding:120px 5%;
+}
+
+.section-title{
+text-align:center;
+font-size:3rem;
+margin-bottom:60px;
+letter-spacing:3px;
+}
+
+.blog-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:40px;
+}
+
+.blog-card{
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(15px);
+border-radius:15px;
+overflow:hidden;
+transition:0.4s;
+}
+
+.blog-card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+.blog-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.blog-content{
+padding:20px;
+}
+
+.blog-meta{
+font-size:0.8rem;
+opacity:0.7;
+margin-bottom:10px;
+}
+
+.blog-content h3{
+margin:10px 0;
+font-size:1.4rem;
+}
+
+.blog-content p{
+font-size:0.9rem;
+opacity:0.8;
+margin-bottom:20px;
+}
+
+.blog-footer{
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-size:0.9rem;
+border-top:1px solid rgba(255,255,255,0.1);
+padding-top:12px;
+}
+
+.blog-footer span{
+cursor:pointer;
+transition:0.3s;
+}
+
+.blog-footer span:hover{
+color:#00e0ff;
+}
+
+/* ------------------ FOOTER ------------------ */
+
+.main-footer{
+margin-top:100px;
+padding:60px 5%;
+background:rgba(0,0,0,0.8);
+text-align:center;
+}
+
+.risk-text{
+max-width:800px;
+margin:0 auto;
+opacity:0.6;
+font-size:0.85rem;
+line-height:1.6;
+}
+
+</style>
+
+</head>
+<body>
+
+<header class="main-header">
+<div class="nav-container">
+<div class="logo">
+<img src="logo.png" alt="3K Investment Partners">
+</div>
+
+<nav class="nav-links">
+<a href="index.html">Home</a>
+<a href="#">About Us</a>
+<a href="#">Services</a>
+<a href="#">Products</a>
+<a href="blogs.html" style="color:#00e0ff;">Blog</a>
+<a href="index.html#contact">Contact Us</a>
+
+
+<div class="dropdown">
+<a href="#">Login ▾</a>
+<div class="dropdown-menu">
+<a href="#">NPS Account Login</a>
+<a href="#">Demat Account Login</a>
+<a href="#">Globalise Account Login</a>
+<a href="#">Jiraaf</a>
+<a href="#">Finzy Account Login</a>
+<a href="#">Mutual Fund Client Login</a>
+</div>
+</div>
+</nav>
+
+<a href="#" class="appointment-btn">Book Consultation</a>
+</div>
+</header>
+
+<section class="blog-section">
+
+<h2 class="section-title">BLOGS</h2>
+
+<div class="blog-container" id="blogContainer">
+
+</div>
+
+</section>
+
+<footer class="main-footer">
+<p class="risk-text">
+Mutual fund investments are subject to market risks. Please read the scheme information carefully before investing. Past performance is not indicative of future returns.
+</p>
+</footer>
+
+<script>
+
+/* Shrink Header */
+window.addEventListener("scroll",function(){
+document.querySelector(".main-header")
+.classList.toggle("scrolled",window.scrollY>50);
+});
+
+/* BLOG DATA */
+
+const blogs=[
+{
+title:"Why People Don't Make Money?",
+desc:"In India, despite a growing economy, many people still struggle to build wealth.",
+img:"https://images.unsplash.com/photo-1554224155-6726b3ff858f",
+link:"https://www.investopedia.com/articles/basics/06/invest1000.asp"
+},
+{
+title:"Smart Retirement Planning",
+desc:"Compounding is the 8th wonder of the world. Start early, retire comfortably.",
+img:"https://images.unsplash.com/photo-1569025690938-a00729c9e1b9",
+link:"https://www.forbes.com/advisor/retirement/"
+},
+{
+title:"Global Diversification Strategy",
+desc:"Why investing outside India reduces risk and enhances portfolio stability.",
+img:"https://images.unsplash.com/photo-1556742031-c6961e8560b0",
+link:"https://www.morningstar.com/articles/1030891/why-global-diversification-matters"
+},
+{
+title:"Tax Saving with ELSS",
+desc:"Save taxes and build wealth simultaneously using disciplined investing.",
+img:"https://images.unsplash.com/photo-1518544887870-6d7b6d7b9a33",
+link:"https://cleartax.in/s/elss"
+},
+{
+title:"Risk vs Reward",
+desc:"Understanding volatility is key to becoming a confident investor.",
+img:"https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+link:"https://www.investopedia.com/terms/r/riskrewardratio.asp"
+},
+{
+title:"Building Generational Wealth",
+desc:"Wealth isn't income. It's assets that work for you.",
+img:"https://images.unsplash.com/photo-1559526324-593bc073d938",
+link:"https://www.businessinsider.com/personal-finance/build-generational-wealth"
+},
+{
+title:"Financial Freedom Blueprint",
+desc:"How structured portfolio allocation creates real independence.",
+img:"https://images.unsplash.com/photo-1508385082359-f38ae991e8f2",
+link:"https://www.nerdwallet.com/article/investing/financial-independence"
+},
+{
+title:"Market Cycles Explained",
+desc:"Understanding economic cycles helps time portfolio rebalancing.",
+img:"https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+link:"https://www.investopedia.com/terms/m/marketcycle.asp"
+},
+{
+title:"Asset Allocation Basics",
+desc:"Equity, debt, gold — balance is everything.",
+img:"https://images.unsplash.com/photo-1520607162513-77705c0f0d4a",
+link:"https://www.fidelity.com/viewpoints/investing-ideas/asset-allocation"
+},
+{
+title:"Inflation & Your Portfolio",
+desc:"Inflation silently erodes wealth. Here’s how to hedge it.",
+img:"https://images.unsplash.com/photo-1642543492481-44e81e3914a7",
+link:"https://www.investopedia.com/articles/investing/090915/how-inflation-affects-your-investments.asp"
+}
+];
+
+/* RENDER BLOGS */
+
+const container=document.getElementById("blogContainer");
+
+blogs.forEach(blog=>{
+const card=document.createElement("div");
+card.className="blog-card";
+
+card.innerHTML=`
+<a href="${blog.link}" target="_blank">
+<img src="${blog.img}" alt="${blog.title}">
+</a>
+<div class="blog-content">
+<div class="blog-meta">support@3kip.in • 2 min read</div>
+<h3><a href="${blog.link}" target="_blank">${blog.title}</a></h3>
+<p>${blog.desc}</p>
+<div class="blog-footer">
+<span onclick="increase(this)">👁 0</span>
+<span onclick="increase(this)">💬 0</span>
+<span onclick="like(this)">❤️ 0</span>
+</div>
+</div>
+`;
+
+container.appendChild(card);
+});
+
+/* INTERACTIONS */
+
+function increase(el){
+let num=parseInt(el.innerText.split(" ")[1]);
+num++;
+el.innerHTML=el.innerText.split(" ")[0]+" "+num;
+}
+
+function like(el){
+let num=parseInt(el.innerText.split(" ")[1]);
+num++;
+el.innerHTML="❤️ "+num;
+el.style.color="#ff4d6d";
+}
+
+</script>
+
+</body>
+</html>
